@@ -1,0 +1,17 @@
+{
+  "nom": "SoloQ Challenge 2027",
+  "region": "euw",
+  "debut": "2027-01-11",
+  "fin": "2027-01-24",
+  "fuseau": "Europe/Paris",
+  "inscription": 15,
+  "quotaSemaine": 3,
+  "quotaWeekend": 10,
+  "penalite": 50,
+  "minParties": 20,
+  "bonus": {
+    "IRON": 800,
+    "BRONZE": 400
+  },
+  "renouvelerOpgg": true
+}
